@@ -1,0 +1,15 @@
+c:\CSharp Projects\PlaylistManager\bin\Debug\net10.0\PlaylistManager.exe
+c:\CSharp Projects\PlaylistManager\bin\Debug\net10.0\PlaylistManager.deps.json
+c:\CSharp Projects\PlaylistManager\bin\Debug\net10.0\PlaylistManager.runtimeconfig.json
+c:\CSharp Projects\PlaylistManager\bin\Debug\net10.0\PlaylistManager.dll
+c:\CSharp Projects\PlaylistManager\bin\Debug\net10.0\PlaylistManager.pdb
+c:\CSharp Projects\PlaylistManager\obj\Debug\net10.0\PlaylistManager.GeneratedMSBuildEditorConfig.editorconfig
+c:\CSharp Projects\PlaylistManager\obj\Debug\net10.0\PlaylistManager.AssemblyInfoInputs.cache
+c:\CSharp Projects\PlaylistManager\obj\Debug\net10.0\PlaylistManager.AssemblyInfo.cs
+c:\CSharp Projects\PlaylistManager\obj\Debug\net10.0\PlaylistManager.csproj.CoreCompileInputs.cache
+c:\CSharp Projects\PlaylistManager\obj\Debug\net10.0\PlaylistManager.dll
+c:\CSharp Projects\PlaylistManager\obj\Debug\net10.0\refint\PlaylistManager.dll
+c:\CSharp Projects\PlaylistManager\obj\Debug\net10.0\PlaylistManager.pdb
+c:\CSharp Projects\PlaylistManager\obj\Debug\net10.0\PlaylistManager.genruntimeconfig.cache
+c:\CSharp Projects\PlaylistManager\obj\Debug\net10.0\ref\PlaylistManager.dll
+c:\CSharp Projects\PlaylistManager\bin\Debug\net10.0\songs_dataset.csv
